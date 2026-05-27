@@ -2,9 +2,14 @@ import math
 import matplotlib.pyplot as plt
 import numpy as np
 
-print("=== BJT 放大器低頻波德圖自動計算程式 ===")
-print("請依提示輸入電路參數（數值即可，不需加單位）：")
-print("-" * 40)
+# 完美的啟動宣告區塊
+print("=" * 70)
+print("電子電路頻率響應分析器 (Bode Plot Analyzer)")
+print("Copyright (C) 2026 makitarin")
+print("Licensed under GNU GPLv3 or later.")
+print("Project Link: https://github.com/MAKITARIN943026/bode-pilot")
+print("=" * 70)
+print()
 
 # ==========================================
 # 1. 使用者輸入電路參數
