@@ -1,8 +1,6 @@
 import math
 import matplotlib.pyplot as plt
 import numpy as np
-
-# 完美的啟動宣告區塊
 print("=" * 70)
 print("電子電路頻率響應分析器 (Bode Plot Analyzer)")
 print("Copyright (C) 2026 makitarin")
